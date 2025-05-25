@@ -1,4 +1,4 @@
-General Types:
+## Types:
 
 - [Tree Recursion](Leetcode-Tree)
 - [Two Pointers](Leetcode-Two-Pointers)
