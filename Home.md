@@ -2,5 +2,5 @@
 
 Welcome to the Interview Prep! Click on a topic below to explore:
 
-- ## [Leetcode](Leetcode) ### - patterns and Python templates
-- ## [Deep Learning](Deep-Learning) ### - common NN's and implementation examples
+- ## [Leetcode](Leetcode) - *patterns and Python templates*
+- ## [Deep Learning](Deep-Learning) - *common NN's and implementation examples*
