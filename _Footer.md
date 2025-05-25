@@ -1,5 +1,0 @@
-# Welcome to Data Science Prepping!
-
-## Topics:
-
-### [Deep Learning](deep_learning_structures.md)
