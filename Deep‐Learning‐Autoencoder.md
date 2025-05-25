@@ -1,4 +1,4 @@
-## Simple Autoencoder in TensorFlow/Keras
+## Simple Autoencoder in TensorFlow
 
 ```python
 import tensorflow as tf
@@ -75,7 +75,7 @@ if __name__ == "__main__":
         print(f"Epoch {epoch+1}, Loss: {loss.item():.4f}")
 ```
 
-# VAE in TensorFlow
+## VAE in TensorFlow
 ```python
 import tensorflow as tf
 from tensorflow.keras import layers, Model
