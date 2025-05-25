@@ -1,4 +1,4 @@
-# Simple Autoencoder in TensorFlow/Keras
+## Simple Autoencoder in TensorFlow/Keras
 
 ```python
 import tensorflow as tf
