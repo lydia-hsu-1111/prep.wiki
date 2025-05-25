@@ -1,4 +1,4 @@
-# Introduction to Deep Learning Structures
+# Common Deep Learning Structures
 
 Deep learning models are built using layers of neurons that automatically learn representations from data. This guide introduces core structures commonly used in deep learning architectures.
 
