@@ -1,3 +1,3 @@
-Different Types of Questions:
+General Types:
 
 - [Tree Recursion](Leetcode-Tree)
