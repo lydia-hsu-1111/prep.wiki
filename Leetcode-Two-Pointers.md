@@ -1,5 +1,3 @@
-# 🧭 Two Pointers Technique
-
 ## What Is It?
 
 The **Two Pointers** technique uses two indices (pointers) to traverse a data structure — usually from opposite ends or with varying speed.
