@@ -3,4 +3,4 @@
 
 ## Topics:
 
-### [Deep Learning](deep_learning_structures.md)
+### [Deep Learning](deep_learning_structures.html)
