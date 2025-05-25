@@ -142,7 +142,7 @@ Generator tries to fool the Discriminator.
 
 ---
 
-## 🔚 Summary Table
+## Summary Table
 
 | Structure     | Use Case         | Key Feature             |
 |---------------|------------------|--------------------------|
