@@ -45,3 +45,35 @@ while fast and fast.next:
     if slow == fast:
         return True
 ```
+### 4. Two-Pointer where left starts after a search condition
+```python
+def two_pointer_template(nums):
+    n = len(nums)
+    left = 0
+    right = 0
+
+    # move right to the first valid start position
+    while right < n and not is_valid_start(nums[right]):
+        right += 1
+    left = right  # start left from valid position
+
+    result = 0
+
+    while right < n:
+        # expand right pointer while condition holds
+        while right < n and is_valid_window(nums, left, right):
+            # do your processing here
+            result += process_window(nums, left, right)
+            right += 1
+
+        # shrink left to restore condition if needed
+        while left < right and not is_valid_window(nums, left, right - 1):
+            left += 1
+
+        # or move both if you finished a segment
+        if right < n and not is_valid_start(nums[right]):
+            right += 1
+            left = right
+
+    return result
+```
