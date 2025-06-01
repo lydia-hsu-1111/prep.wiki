@@ -18,7 +18,19 @@ def recursive_function(node):
     return result
 ```
 
-Compare Leetcode 124 and 543
+## Compare Leetcode 124 and 543
+
+## Why post-order tree recursion is often trickier:
+# You need info from both children before deciding what to do at the current node.
+This means you have to manage and combine multiple results — sometimes carefully handling nulls, edge cases, or multiple return values.
+
+# It’s “bottom-up” reasoning:
+Unlike pre-order (root first) or in-order (mostly BSTs with sorted traversal), post-order forces you to think about solving smaller subproblems fully before you can solve the bigger one.
+
+# State aggregation and passing values upward:
+Many advanced tree problems (max path sum, diameter, subtree computations, LCA variants) require you to compute partial results for subtrees and combine them correctly. The combination logic can get subtle.
+
+# You have to keep track of global state (e.g., max path length) separately because the answer might not be purely from one recursive call but from combining both subtrees at the current node.
 
 ## Tips to master post-order tree problems:
 1. Draw the tree and label return values from left and right subtrees.
