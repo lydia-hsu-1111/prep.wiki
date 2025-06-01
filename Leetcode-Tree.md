@@ -46,15 +46,20 @@ class Solution:
         def check(node):
             if not node:
                 return 0
+            
             left = check(node.left)
             if left is False:
                 return False
+
             right = check(node.right)
             if right is False:
                 return False
+
             if abs(left - right) > 1:
                 return False
+
             return max(left, right) + 1
+
         return check(root) is not False
 ```
 2. Lowest Common Ancestor
@@ -64,14 +69,18 @@ class Solution:
         def dfs(node):
             if not node or node == p or node == q:
                 return node
+
             left = dfs(node.left)
             right = dfs(node.right)
+
             if left and right:
                 return node
             if left:
                 return left
             if right:
                 return right
+
             return None  # optional, for clarity
+
         return dfs(root)
 ```
