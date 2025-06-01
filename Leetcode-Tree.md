@@ -17,3 +17,5 @@ def recursive_function(node):
     
     return result
 ```
+
+Compare Leetcode 124 and 543
