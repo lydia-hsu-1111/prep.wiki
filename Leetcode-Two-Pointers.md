@@ -77,8 +77,7 @@ def two_pointer_template(nums):
 
     return result
 ```
-### 5. Sliding window
-**Example** (Minimum Subarray Length):
+### 5. Sliding Window (e.g. Minimum Subarray Length)
 ```python
 left = 0
 for right in range(len(nums)):
