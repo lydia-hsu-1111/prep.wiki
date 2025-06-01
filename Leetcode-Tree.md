@@ -18,7 +18,6 @@ def recursive_function(node):
     return result
 ```
 
-## Compare Leetcode 124 and 543
 
 # Why post-order tree recursion is often trickier:
 1. You need info from both children before deciding what to do at the current node.
