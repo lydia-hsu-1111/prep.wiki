@@ -37,3 +37,41 @@ Many advanced tree problems (max path sum, diameter, subtree computations, LCA v
 3. Keep a global variable outside recursion for things like max values.
 4. Write base cases first (null nodes).
 5. Practice breaking down problems into “solve left subtree”, “solve right subtree”, “combine results” pattern.
+
+# Examples to compare:
+1. Check Balanced Tree
+```python
+class Solution:
+    def isBalanced(self, root: Optional[TreeNode]) -> bool:
+        def check(node):
+            if not node:
+                return 0
+            left = check(node.left)
+            if left is False:
+                return False
+            right = check(node.right)
+            if right is False:
+                return False
+            if abs(left - right) > 1:
+                return False
+            return max(left, right) + 1
+        return check(root) is not False
+```
+2. Lowest Common Ancestor
+```python
+class Solution:
+    def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
+        def dfs(node):
+            if not node or node == p or node == q:
+                return node
+            left = dfs(node.left)
+            right = dfs(node.right)
+            if left and right:
+                return node
+            if left:
+                return left
+            if right:
+                return right
+            return None  # optional, for clarity
+        return dfs(root)
+```
