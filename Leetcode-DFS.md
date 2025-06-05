@@ -49,3 +49,24 @@ class Solution:
 
         return False
 ```
+3. Coin Change
+```python
+class Solution:
+    def coinChange(self, coins: List[int], amount: int) -> int:
+        coins.sort()
+        
+        from functools import lru_cache
+        @lru_cache(None)
+
+        def dfs(amount):
+            if amount == 0:
+                return 0
+            if amount < 0:
+                return float("inf")
+            if amount in coins:
+                return 1
+            return min([dfs(amount-c) for c in coins]) + 1
+
+        res = dfs(amount)
+        return res if res != float('inf') else -1
+```
