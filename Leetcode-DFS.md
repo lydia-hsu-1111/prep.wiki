@@ -22,4 +22,29 @@ class Solution:
 ```
 2. Word Search
 ```python
+class Solution:
+    def exist(self, board: List[List[str]], word: str) -> bool:
+        m = len(board)
+        n = len(board[0])
+
+        def dfs(x,y,ind):
+            if ind == len(word): 
+                return True           
+            if x < 0 or x >= m or y < 0 or y >= n or board[x][y] != word[ind]:
+                return False
+            
+            ind +=1
+            temp = board[x][y]
+            board[x][y] = '*'
+            found = dfs(x+1, y, ind) or dfs(x-1, y, ind) or dfs(x, y+1, ind) or dfs(x, y-1, ind) 
+            board[x][y] = temp
+
+            return found
+        
+        for i in range(m):
+            for j in range(n):
+                if board[i][j] == word[0]and dfs(i,j,0):
+                    return True
+
+        return False
 ```
