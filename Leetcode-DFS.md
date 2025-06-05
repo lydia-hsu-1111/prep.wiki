@@ -5,6 +5,7 @@ class Solution:
         count = 0
         m = len(grid)
         n = len(grid[0])
+        
         def dfs(x,y):
             directions = [(1,0),(-1,0),(0,1),(0,-1)]
             for dx, dy in directions:
