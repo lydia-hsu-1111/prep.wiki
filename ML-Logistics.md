@@ -4,9 +4,7 @@
 
 We model the probability of a binary target \( y_i \in \{0, 1\} \) given features \( \mathbf{x}_i \in \mathbb{R}^d \):
 
-<pre>
 P(y_i = 1 \mid \mathbf{x}_i; \boldsymbol{\beta}) = \sigma(\mathbf{x}_i^\top \boldsymbol{\beta}) = \frac{1}{1 + e^{-\mathbf{x}_i^\top \boldsymbol{\beta}}}
-</pre>
 
 where \( \sigma(z) \) is the sigmoid function, and \( \boldsymbol{\beta} \) is the parameter vector.
 
